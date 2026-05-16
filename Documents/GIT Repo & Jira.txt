@@ -1,0 +1,15 @@
+Git Repos:
+	Front-end: https://git.fhict.nl/I530385/sem3-individual-project-fe
+	Back-end: https://git.fhict.nl/I530385/sem3-individual-project
+
+
+Jira Project:
+https://student-team-fontys-s3-group3.atlassian.net/jira/software/projects/PPS3/boards/34/timeline?shared=&atlOrigin=eyJpIjoiNGIxNmExZDU5OTE1NDViN2JiYjlmMjhhOWRlYWY4YzAiLCJwIjoiaiJ9
+
+Basic User login:
+email: test@123.nl
+password: testpw
+
+Admin User login:
+email: admin@gmail.com
+password: test123
